@@ -1,0 +1,1 @@
+everything completed ... backend contains the backend code and frontend folder contains the reqd frontend code. Login works properly and manager also. Just did not get the time to host it on vercel .. short on time as started the assignment late due to college assignments and work.
